@@ -1,0 +1,12 @@
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\bin\Debug\machine project.exe.config
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\bin\Debug\machine project.exe
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\bin\Debug\machine project.pdb
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\bin\Debug\machine project.xml
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine project.vbprojResolveAssemblyReference.cache
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine_project.Form1.resources
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine_project.Resources.resources
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine project.vbproj.GenerateResource.Cache
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine project.exe
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine project.xml
+c:\users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine project.pdb
+C:\Users\zl0vi\documents\visual studio 2015\Projects\machine project\machine project\obj\Debug\machine_project.Form2.resources
